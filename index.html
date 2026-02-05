@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login</title>
+</head>
+<body>
+    <div class="container" id="login" style="display:none;">
+      <h1 class="form-title">login</h1>
+      <h1>De La Salle Dasmariñas TESDA Assessment Center</h1>
+      <p>Please Enter Your Credentials.</p>
+      <form method="post">
+          <div class="input-group">
+            <i class="fa-solid fa-envelope"></i>
+              <input type="email" name="email" id="Email" placeholder="Email" required>
+            <label for="Email">Enter Email</label>
+          </div>
+          <div class="input-group">
+            <i class="fa-solid fa-lock"></i>
+              <input type="password" name="password" id="Password" placeholder="Password" required>
+            <label for="Password">Enter Password</label>
+          </div>
+          <p class="recover">
+              <a href="Recovery.html">Recover Password</a>
+          </p>
+          <button type="button" onclick="goTodashboard">Log In</button>
+      </form>
+      <div class="icons">
+           <i class="fab fa-google"></i>
+           <i class="fab fa-facebook"></i>
+      </div>
+      <div class="links">
+          <p>Don't Have An Account?</p>
+          <button id="login">Log In</button>
+      </div> 
+  </div>
+</body>
+</html>
